@@ -12,22 +12,22 @@
   <nav>
     <div class="personal__logo">Tein Gilbert</div>
   <ul class="nav__link--list">
-    <li>
-      <a href="" class=
+     <li class="nav__link">
+      <a href="#languages" class=
       "nav__link--anchor
-      link_hover-effect
+      link__hover-effect
       link__hover-effect--black
       ">languages</a>   
      </li>
-         <li>
-      <a href="" class=
+     <li class="nav__link">
+      <a href="#projects" class=
       "nav__link--anchor
-      link_hover-effect
+      link__hover-effect
       link__hover-effect--black
       ">projects</a>   
      </li>
-         <li>
-      <a href="#contact" class="
+     <li class="nav__link">
+      <a href="mailto:lobeaux20@gmail.com" class="
       nav__link--anchor
       nav__link--anchor-primary
       ">Contact</a>   
@@ -41,7 +41,7 @@
         <img src="./assets/Tein-Me.jpg" class="about-me__picture" alt="Tein Gilbert">
       </figure>
       <h1 class="about-me__info--title">
-        Hello! I am <span class="text--green">Tein Gilbert!</span> ✌️
+        Hello! I am <span class="text--green">Tein Gilbert!</span>&nbsp;<span class="peace">✌️</span>
       </h1>
       <p class="about-me__info--para">
         Hello! I am Tein. I am currently learning to be a <strong class="text--green">frontend/backend engineer</strong>. I also have plans to get into other avenues, such as data analyst, and python for sure. I have ambition's of learning more and more as the year's go on. Also, i am currently in the very early stages of designing the basics of my very own mmo/rpg world. 
@@ -56,7 +56,7 @@
        <a href=""  class="about-me__link">
       <i class="fa-solid fa-square-envelope"></i>
       </a>
-       <a href=""  class="about-me__link">
+       <a href="./assets/Example Resume.pdf" target="_blank" class="about-me__link">
       <i class="fa-regular fa-file-pdf"></i>
       </a>
    </div>
@@ -102,34 +102,6 @@
             </figure>
             <span class="language__name">Typescript</span>
            </div>
-
-          <div class="language">
-          <figure class="language__img--wrapper">
-            <img src="https://cdn.iconscout.com/icon/free/png-256/vue-282497.png" alt="" class="language__img">
-            </figure>   
-            <span class="language__name">HTML</span>
-           </div>
-
-          <div class="language">
-          <figure class="language__img--wrapper">
-            <img src="https://cdn.iconscout.com/icon/free/png-256/nuxt-dot-js-3628959-3030184.png" alt="" class="language__img">
-            </figure>
-             <span class="language__name">HTML</span>
-           </div>
-
-          <div class="language">
-          <figure class="language__img--wrapper">
-            <img src="https://cdn.iconscout.com/icon/free/png-256/react-3-1175109.png" alt="" class="language__img">
-            </figure> 
-            <span class="language__name">HTML</span>
-           </div>
-
-          <div class="language">
-          <figure class="language__img--wrapper">
-            <img src="https://mobx.js.org/img/mobx.png" alt="" class="language__img">
-            </figure>
-              <span class="language__name">HTML</span>
-          </div>
 
         </div>
       </div>
@@ -235,39 +207,54 @@
   </div>
 </section>
 <footer>
-  <div class="row">
-    <a href="#">
-      <figure>
-        <img src="./assets/logo.svg" class="footer__logo" alt="">
-      </figure>
-    </a>
-    <div class="footer__social--list">
-      <a href="https://www.github.com/tein26skarekrohw"https://google.com" target="_blank" class="
-      footer__social--link
-      link__hover-effect
-      link__hover-effect--green
-      " target_"blank">GitHub</a>
-  ]
-        <div class="footer__social--list">
-      <a href=""https://google.com" target="_blank" class="
-      footer__social--link
-      link__hover-effect
-      link__hover-effect--green "target"_blank;>LinkedIn
-    </a>
-        <div class="footer__social--list">
-      <a href="mailto:lobeaux20@gmail.com"https://google.com" target="_blank" class="
-      footer__social--link
-      link__hover-effect
-      link__hover-effect--green
-      "targe"_blank">Email
-    </a>
-         <div class="footer__social--list">
-      <a href=""./assets/example resume.pdf" target="_blank" class="
-      footer__social--link
-      link__hover-effect
-      link__hover-effect--green
-      target="_blank">Resume
-    </a>
+  <div class="container">
+
+    <div class="row footer__row">
+      <a href="#" class="footer__anchor">
+        <figure>
+          <span class="footer__logo--popper">
+            TOP
+            <i class="fas fa-arrow-up"></i>
+          </span>
+          <img src="./assets/logo.svg" class="footer__logo" alt="">
+        </figure>
+      </a>
+  
+      <div class="footer__social--list">
+        <a
+          href="https://www.github.com/tein26skarekrohw"
+          target="_blank"
+          class="footer__social--link link__hover-effect link__hover-effect--green"
+        >
+          GitHub
+        </a>
+  
+        <a
+          href="https://google.com"
+          target="_blank"
+          class="footer__social--link link__hover-effect link__hover-effect--green"
+        >
+          LinkedIn
+        </a>
+  
+        <a
+          href="mailto:lobeaux20@gmail.com"
+          target="_blank"
+          class="footer__social--link link__hover-effect link__hover-effect--green"
+        >
+          Email
+        </a>
+  
+        <a
+          href="./assets/example resume.pdf"
+          target="_blank"
+          class="footer__social--link link__hover-effect link__hover-effect--green"
+        >
+          Resume
+        </a>
+      </div>
+
+      <div class="footer__copyright">Copyright © 2026 Tein Gilbert</div>
     </div>
   </div>
 </footer>
